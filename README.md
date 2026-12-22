@@ -33,8 +33,9 @@ cd backend
 pip install -r requirements.txt
 python server.py
 
-# Frontend
+# Frontend (the backend above serves on port 8001)
 cd frontend
+echo "REACT_APP_BACKEND_URL=http://localhost:8001" > .env
 yarn install
 yarn start
 ```
